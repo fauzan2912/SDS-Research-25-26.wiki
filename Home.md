@@ -9,13 +9,13 @@ This Wiki contains all the documentation for the [Project Title] research projec
 
 ## Quick Navigation
 
-*   **[Project Overview](https://github.com/YourUsername/YourRepo/wiki/Project-Overview):** Understand the "why" behind our project—the problem statement, research questions, and motivation.
-*   **[Getting Started](https://github.com/YourUsername/YourRepo/wiki/Getting-Started):** Step-by-step instructions to set up the project environment on your local machine.
-*   **[Dataset Information](https://github.com/YourUsername/YourRepo/wiki/Dataset-Information):** Details on the data sources we are using.
-*   **[Methodology](https://github.com/YourUsername/YourRepo/wiki/Methodology):** A deep dive into our technical approach, models, and algorithms.
-*   **[How to Run the Code](https://github.com/YourUsername/YourRepo/wiki/How-to-Run-the-Code):** Instructions for executing the main scripts.
-*   **[Contribution Guidelines](https://github.com/YourUsername/YourRepo/wiki/Contribution-Guidelines):** Our team's rules for contributing code to this repository.
-*   **[Project Timeline](https://github.com/YourUsername/YourRepo/wiki/Project-Timeline):** Key deadlines and milestones for our project.
+*   **[Project Overview](https://github.com/fauzan2912/SDS-Research-25-26/wiki/1.-Project-Overview):** Understand the "why" behind our project—the problem statement, research questions, and motivation.
+*   **[Getting Started](https://github.com/fauzan2912/SDS-Research-25-26/wiki/2.-Getting-Started):** Step-by-step instructions to set up the project environment on your local machine.
+*   **[Dataset Information](https://github.com/fauzan2912/SDS-Research-25-26/wiki/3.-Dataset-Information):** Details on the data sources we are using.
+*   **[Methodology](https://github.com/fauzan2912/SDS-Research-25-26/wiki/Methodology):** A deep dive into our technical approach, models, and algorithms.
+*   **[How to Run the Code](https://github.com/fauzan2912/SDS-Research-25-26/wiki/4.-How-to-Run-the-Code):** Instructions for executing the main scripts.
+*   **[Contribution Guidelines](https://github.com/fauzan2912/SDS-Research-25-26/wiki/5.-Contribution-Guidelines):** Our team's rules for contributing code to this repository.
+*   **[Project Timeline](https://github.com/fauzan2912/SDS-Research-25-26/wiki/6.-Project-Timeline):** Key deadlines and milestones for our project.
 
 ---
 
